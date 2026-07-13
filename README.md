@@ -1,4 +1,4 @@
-<h1 align="center">🎮 Classic Python Pong Game 🎮</h1>
+<h1 align="center"> Classic Python Pong Game </h1>
 
 <p align="center">
   <strong>A polished, retro-inspired two-player Pong game built using Python, Turtle Graphics, and Pygame.</strong>
@@ -14,7 +14,7 @@
 
 ---
 
-<h2 align="center">✨ Features</h2>
+<h2 align="center"> Features</h2>
 
 *   **Classic Gameplay**: Seamless physics, wall bounces, paddle collision detection, and score tracking.
 *   **Two-Player Support**: Fully localized inputs for head-to-head match-ups.
@@ -32,7 +32,7 @@
 
 ---
 
-<h2 align="center">🎮 Game Controls</h2>
+<h2 align="center"> Game Controls</h2>
 
 <div align="center">
 
@@ -45,7 +45,7 @@
 
 ---
 
-<h2 align="center">🚀 Quick Start</h2>
+<h2 align="center"> Quick Start</h2>
 
 ### Prerequisites
 Make sure you have Python 3 and `pygame` installed. You can install Pygame via pip:
